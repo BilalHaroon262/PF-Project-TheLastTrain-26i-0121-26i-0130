@@ -106,7 +106,7 @@ void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES]){
     cout << "  " << (objectives[OBJ_CLUE_7] ? "[DONE]" :"[INCOMPLETE]") << " Clue Digit 7 found in F5-R1 (+10)" << endl;
     cout << "  " << (objectives[OBJ_CABINET_UNLOCKED]? "[DONE]" :"[INCOMPLETE]") << " Cabinet unlocked with 427 (+30)" << endl;
     cout << "  " << (objectives[OBJ_TRAIN_KEY] ? "[DONE]" :"[INCOMPLETE]") << " Train Key obtained (+10)"<< endl;
-    cout << "  " << (objectives[OBJ_FUSE_COLLECTED]? "[DONE]" :"[INCOMPLTE]") << " Fuse picked Up" << endl;
+    cout << "  " << (objectives[OBJ_FUSE_COLLECTED]? "[DONE]" :"[INCOMPLETE]") << " Fuse picked Up" << endl;
     cout << "  " << (objectives[OBJ_FUSE_INSTALLED]? "[DONE]" :"[INCOMPLETE]") << " Fuse installed at Control Panel (+20)" << endl;
     cout << "  " << (objectives[OBJ_LIFT_PASS] ? "[DONE]" :"[INCOMPLETE]") << " Lift Pass collected (+20)" << endl;
     cout << "  " << (objectives[OBJ_LIFT2_ACTIVE] ? "[DONE]" :"[INCOMPLETE]") << " Lift 2 power restored" << endl;
