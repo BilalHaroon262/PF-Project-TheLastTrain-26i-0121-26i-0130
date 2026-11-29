@@ -137,7 +137,7 @@ bool handleInspectCommand(int currentFloor, int currentRoom,
     if (hasRoomObject(roomEntities, entityCount, floor, room, ENT_CLUE_2) && !objectives[OBJ_CLUE_2]){
         objectives[OBJ_CLUE_2] = true;
         applyScoreDelta(score, SCORE_CLUE_FOUND);
-        cout << "Digit 5 found! (+10)" << endl;}
+        cout << "Digit 2 found! (+10)" << endl;}
     if (hasRoomObject(roomEntities, entityCount, floor, room, ENT_CLUE_7) && !objectives[OBJ_CLUE_7]){
         objectives[OBJ_CLUE_7] = true;
         applyScoreDelta(score, SCORE_CLUE_FOUND);
@@ -184,10 +184,16 @@ bool handleCollectCommand(char itemSymbol, int currentFloor, int currentRoom,
         cout << "Digit " << itemSymbol << " collected." <<endl;
         return true;}  
 
-    if (itemSymbol == ENT_CONTROL_PANEL || itemSymbol == ENT_PASSENGER || itemSymbol == ENT_CAT){
-        cout << "Cannot collect " << itemSymbol << ", it needs the Cat Carrier (F5-R3) to be picked up with." <<endl;
+    if (itemSymbol == ENT_CAT){
+        cout << "Cannot collect the cat, it needs the Cat Carrier (F5-R3) to be picked up with." <<endl;
         return false;
     }
+    if(itemSymbol == ENT_CONTROL_PANEL){
+        cout << "Get the fuse from (F3-R2)" << endl;
+        return false;}
+    if(itemSymbol == ENT_PASSENGER){
+        cout << "Cannot collect the passenger, get the Medical kit  first(F4-R2)" << endl;
+        return false;}
     if (itemSymbol == ENT_ENERGY_PACK || itemSymbol == ENT_EMERGENCY_TOOLKIT || itemSymbol == ENT_OBSERVATION_TOKEN){
         eraseRoomObject(roomEntities, entityCount, floor, room, itemSymbol);
         applyResourceDelta(energy, time, COST_ITEM_PICKUP_ENERGY, COST_ITEM_PICKUP_TIME);
@@ -313,7 +319,7 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,
             objectives[OBJ_MISSION_WON] = true;
             applyResourceDelta(energy, time, COST_ITEM_USE_ENERGY, COST_ITEM_USE_TIME);
             applyScoreDelta(score, SCORE_PREPARE_TRAIN + SCORE_MISSION_VICTORY);
-            cout << "Train boarded! You win! (+200)!" << endl;
+            cout << "Train boarded! You win :D! (+200)!" << endl;
             return true;
         default:
             cout << "Item '" << itemSymbol << "' cannot be used directly here." << endl;

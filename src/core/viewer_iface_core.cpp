@@ -100,19 +100,19 @@ void renderAsciiBuilding(int playerFloor, int playerRoom, const char horizontalC
         else             cout << "\n     |  +-----------+-----------+-----------+-----------+" << endl; }}
 void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES]){
     printHeader("MISSION PROGRESS TRACKER");
-    cout << "  " << (objectives[OBJ_MASTER_KEY]? "[DONE]" :"[PENDING]]") << " Master Key collected (+10)" << endl;
-    cout << "  " << (objectives[OBJ_CLUE_4] ? "[DONE]" :"[PENDING]") << " Clue Digit 4 found in F3-R2 (+10)" << endl;
-    cout << "  " << (objectives[OBJ_CLUE_2] ? "[DONE]" :"[PENDING]") << " Clue Digit 2 found in F4-R3 (+10)" << endl;
-    cout << "  " << (objectives[OBJ_CLUE_7] ? "[DONE]" :"[PENDING]") << " Clue Digit 7 found in F5-R1 (+10)" << endl;
-    cout << "  " << (objectives[OBJ_CABINET_UNLOCKED]? "[DONE]" :"[PENDING]") << " Cabinet unlocked with 427 (+30)" << endl;
-    cout << "  " << (objectives[OBJ_TRAIN_KEY] ? "[DONE]" :"[PENDING]") << " Train Key obtained (+10)"<< endl;
-    cout << "  " << (objectives[OBJ_FUSE_COLLECTED]? "[DONE]" :"[PENDING]]") << " Fuse picked Up" << endl;
-    cout << "  " << (objectives[OBJ_FUSE_INSTALLED]? "[DONE]" :"[PENDING]") << " Fuse installed at Control Panel (+20)" << endl;
-    cout << "  " << (objectives[OBJ_LIFT_PASS] ? "[DONE]" :"[PENDING]") << " Lift Pass collected (+20)" << endl;
-    cout << "  " << (objectives[OBJ_LIFT2_ACTIVE] ? "[DONE]" :"[PENDING]") << " Lift 2 power restored" << endl;
-    cout << "  " << (objectives[OBJ_PASSENGER_RESCUED] ? "[DONE]" :"[PENDING]") << " Injured passenger rescued (+100)" << endl;
-    cout << "  " << (objectives[OBJ_CAT_CARRIER] ? "[DONE]" :"[PENDING]") << " Cat Carrier picked Up" << endl;
-    cout << "  " << (objectives[OBJ_CAT_SECURED] ? "[DONE]" :"[PENDING]") << " Stranded Cat secured (+100)" << endl;
-    cout << "  " << (objectives[OBJ_TRAIN_PREPARED] ? "[DONE]" :"[PENDING]") << " Final Train prepared and boarded (+100)" << endl;
-    cout << "  " << (objectives[OBJ_MISSION_WON] ? "[DONE]" :"[PENDING]") << " Mission victory bonus (+100)" << endl;
+    cout << "  " << (objectives[OBJ_MASTER_KEY]? "[DONE]" :"[INCOMPLETE]") << " Master Key collected (+10)" << endl;
+    cout << "  " << (objectives[OBJ_CLUE_4] ? "[DONE]" :"[INCOMPLETE]") << " Clue Digit 4 found in F3-R2 (+10)" << endl;
+    cout << "  " << (objectives[OBJ_CLUE_2] ? "[DONE]" :"[INCOMPLETE]") << " Clue Digit 2 found in F4-R3 (+10)" << endl;
+    cout << "  " << (objectives[OBJ_CLUE_7] ? "[DONE]" :"[INCOMPLETE]") << " Clue Digit 7 found in F5-R1 (+10)" << endl;
+    cout << "  " << (objectives[OBJ_CABINET_UNLOCKED]? "[DONE]" :"[INCOMPLETE]") << " Cabinet unlocked with 427 (+30)" << endl;
+    cout << "  " << (objectives[OBJ_TRAIN_KEY] ? "[DONE]" :"[INCOMPLETE]") << " Train Key obtained (+10)"<< endl;
+    cout << "  " << (objectives[OBJ_FUSE_COLLECTED]? "[DONE]" :"[INCOMPLTE]") << " Fuse picked Up" << endl;
+    cout << "  " << (objectives[OBJ_FUSE_INSTALLED]? "[DONE]" :"[INCOMPLETE]") << " Fuse installed at Control Panel (+20)" << endl;
+    cout << "  " << (objectives[OBJ_LIFT_PASS] ? "[DONE]" :"[INCOMPLETE]") << " Lift Pass collected (+20)" << endl;
+    cout << "  " << (objectives[OBJ_LIFT2_ACTIVE] ? "[DONE]" :"[INCOMPLETE]") << " Lift 2 power restored" << endl;
+    cout << "  " << (objectives[OBJ_PASSENGER_RESCUED] ? "[DONE]" :"[INCOMPLETE]") << " Injured passenger rescued (+100)" << endl;
+    cout << "  " << (objectives[OBJ_CAT_CARRIER] ? "[DONE]" :"[INCOMPLETE]") << " Cat Carrier picked Up" << endl;
+    cout << "  " << (objectives[OBJ_CAT_SECURED] ? "[DONE]" :"[INCOMPLETE]") << " Stranded Cat secured (+100)" << endl;
+    cout << "  " << (objectives[OBJ_TRAIN_PREPARED] ? "[DONE]" :"[INCOMPLETE]") << " Final Train prepared and boarded (+100)" << endl;
+    cout << "  " << (objectives[OBJ_MISSION_WON] ? "[DONE]" :"[INCOMPLETE]") << " Mission victory bonus (+100)" << endl;
 }
