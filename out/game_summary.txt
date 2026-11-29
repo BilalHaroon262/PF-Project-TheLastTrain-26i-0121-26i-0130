@@ -1,0 +1,23 @@
+****************************************************
+                  SESSION AUDIT LOG
+Mission Outcome : VICTORY
+Total Score : 520 / 520
+Energy Balance : 13 / 100
+Time Remaining : 7
+Objectives Audit:
+Master Key (<) : DONE (+10)
+Clue 4 (F3-R2) : DONE (+10)
+Clue 2 (F4-R3) : DONE (+10)
+Clue 7 (F5-R1) : DONE (+10)
+Cabinet Unlocked (427) : DONE (+30)
+Train Key Acquired (^) : DONE (+10)
+Fuse Picked Up (*) : DONE
+Fuse Installed (F3-R4) : DONE (+20)
+Lift Pass Collected (() : DONE (+20)
+Lift 2 Operational : DONE
+Passenger Rescued (!) : DONE (+100)
+Cat Carrier Picked Up (@): DONE
+Cat Secured (~) : DONE (+100)
+Train Prepared (F5-R2) : DONE (+100)
+Full Mission Victory : DONE (+100)
+****************************************************
