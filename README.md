@@ -42,7 +42,6 @@ A deterministic, terminal-based C++17 rescue and building-exploration simulation
 ## Requirements
 
 - A C++ compiler with C++17 support (for example, `g++`).
-- CMake 3.10 or newer, if using the CMake build.
 - Run the program from the project root directory so the relative `data/` and `out/` paths resolve correctly.
 
 ## Build and run
